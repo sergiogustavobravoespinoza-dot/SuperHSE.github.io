@@ -62,6 +62,7 @@
 .payment-steps li span{margin-top:3px;color:#75859a;font-size:10px;line-height:1.6}
 .whatsapp-button{width:100%;margin-top:21px;justify-content:space-between;background:#19a96c;color:white;box-shadow:0 7px 16px rgba(25,169,108,.18)}
 .whatsapp-button:hover{background:#148b59;box-shadow:0 9px 20px rgba(25,169,108,.24)}
+.login-payment-button{width:100%;margin-top:10px;justify-content:space-between}
 .subscription-assurances{max-width:980px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px auto 0}
 .subscription-assurances article{padding:20px;border:1px solid #e5ebf3;border-radius:12px;background:#fff;box-shadow:0 6px 20px rgba(18,48,84,.035)}
 .subscription-assurances article>span{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#eaf8f0;color:#20a96e;font-size:15px;font-weight:800}

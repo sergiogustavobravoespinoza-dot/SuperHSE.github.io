@@ -27,4 +27,47 @@
 .plan-features li:before{content:"✓";position:absolute;left:0;top:0;color:#20a96e;font-weight:800;font-size:14px}
 .plan-features li.feature-unavailable{color:#99a3b0;text-decoration:line-through;margin-top:14px}
 .plan-features li.feature-unavailable:before{content:"×";color:#e95854}
-.subscription-card .plan-select{margin-top:auto;justify-conten
+.subscription-card .plan-select{margin-top:auto;justify-content:space-between}
+
+/* Flujo de pago y activación */
+.payment-panel{max-width:980px;margin:42px auto 0;padding:38px;border:1px solid #dfe8f4;border-radius:20px;background:linear-gradient(135deg,#fff 0%,#f8fbff 100%);box-shadow:0 18px 48px rgba(16,43,78,.09);scroll-margin-top:28px}
+.payment-heading{text-align:center;max-width:610px;margin:0 auto 28px}
+.payment-heading .section-kicker{display:inline-block;padding:8px 13px;border-radius:20px;background:#eef4ff;color:#2866cc;letter-spacing:1px}
+.payment-heading h3{font-size:clamp(23px,3vw,30px);line-height:1.25;letter-spacing:-.8px;margin:14px 0 8px}
+.payment-heading p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.payment-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;align-items:stretch}
+.payment-details{position:relative;overflow:hidden;padding:27px;border-radius:15px;background:linear-gradient(145deg,#102b4e,#174674);color:#fff;box-shadow:0 12px 28px rgba(16,43,78,.16)}
+.payment-details:after{content:"";position:absolute;width:190px;height:190px;right:-95px;bottom:-115px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 22px rgba(255,255,255,.025),0 0 0 44px rgba(255,255,255,.02)}
+.wallet-badges{display:flex;gap:8px;margin-bottom:23px}
+.wallet-badges span{padding:7px 11px;border-radius:6px;background:rgba(255,255,255,.14);font-size:10px;font-weight:800;letter-spacing:.8px}
+.wallet-badges .yape-badge{color:#ffe875}.wallet-badges .plin-badge{color:#b9f2df}
+.payment-details>small,.account-holder small{display:block;color:#b8c9dd;font-size:9px;font-weight:700;letter-spacing:1px}
+.payment-phone{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:9px 0 23px}
+.payment-phone>a{font:800 27px 'Manrope',sans-serif;letter-spacing:.3px;color:#fff}
+.copy-number{padding:8px 10px;border:1px solid rgba(255,255,255,.36);border-radius:6px;background:transparent;color:white;font:600 10px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.copy-number:hover{background:#fff;color:var(--navy)}
+.account-holder{position:relative;z-index:1;padding-top:16px;border-top:1px solid rgba(255,255,255,.18)}
+.account-holder strong{display:block;margin-top:6px;font-size:13px}
+.activation-time{position:relative;z-index:1;margin:19px 0 0;padding:10px 12px;border-radius:7px;background:rgba(255,255,255,.1);color:#dbe7f5;font-size:10px}
+.activation-time strong{color:#ffe16c}
+.payment-steps{padding:25px 26px;border:1px solid #e5ebf3;border-radius:15px;background:#fff}
+.payment-steps h4{font:800 15px 'Manrope',sans-serif;margin:0 0 20px;color:var(--navy)}
+.payment-steps ol{list-style:none;counter-reset:payment-step;margin:0;padding:0}
+.payment-steps li{position:relative;counter-increment:payment-step;padding:0 0 18px 43px}
+.payment-steps li:last-child{padding-bottom:0}
+.payment-steps li:before{content:counter(payment-step);position:absolute;left:0;top:0;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#eaf1ff;color:#2866cc;font-size:11px;font-weight:800}
+.payment-steps li:not(:last-child):after{content:"";position:absolute;left:13px;top:32px;bottom:4px;border-left:1px dashed #cbd8ea}
+.payment-steps li strong,.payment-steps li span{display:block}
+.payment-steps li strong{font-size:11px;line-height:1.5;color:#263d59}
+.payment-steps li span{margin-top:3px;color:#75859a;font-size:10px;line-height:1.6}
+.whatsapp-button{width:100%;margin-top:21px;justify-content:space-between;background:#19a96c;color:white;box-shadow:0 7px 16px rgba(25,169,108,.18)}
+.whatsapp-button:hover{background:#148b59;box-shadow:0 9px 20px rgba(25,169,108,.24)}
+.subscription-assurances{max-width:980px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px auto 0}
+.subscription-assurances article{padding:20px;border:1px solid #e5ebf3;border-radius:12px;background:#fff;box-shadow:0 6px 20px rgba(18,48,84,.035)}
+.subscription-assurances article>span{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#eaf8f0;color:#20a96e;font-size:15px;font-weight:800}
+.subscription-assurances article:nth-child(2)>span{background:#eaf1ff;color:#3478ed}
+.subscription-assurances article:nth-child(3)>span{background:#fff6d7;color:#d89b00}
+.subscription-assurances h4{font:800 12px 'Manrope',sans-serif;color:var(--navy);margin:12px 0 5px}
+.subscription-assurances p{font-size:10px;line-height:1.65;color:var(--muted);margin:0}
+@media(max-width:680px){.payment-panel{margin-top:30px;padding:23px 17px;border-radius:15px}.payment-heading{margin-bottom:22px}.payment-grid{grid-template-columns:1fr;gap:12px}.payment-details{padding:23px}.payment-steps{padding:22px 19px}.subscription-assurances{grid-template-columns:1fr;gap:10px}.subscription-assurances article{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center;padding:14px}.subscription-assurances article>span{grid-row:span 2}.subscription-assurances h4{margin:0 0 3px}.subscription-assurances p{grid-column:2}.payment-phone>a{font-size:25px}}
+@media(max-width:380px){.payment-phone{align-items:flex-start;flex-direction:column}.payment-phone>a{font-size:23px}}

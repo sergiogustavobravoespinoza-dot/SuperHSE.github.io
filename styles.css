@@ -27,37 +27,4 @@
 .plan-features li:before{content:"✓";position:absolute;left:0;top:0;color:#20a96e;font-weight:800;font-size:14px}
 .plan-features li.feature-unavailable{color:#99a3b0;text-decoration:line-through;margin-top:14px}
 .plan-features li.feature-unavailable:before{content:"×";color:#e95854}
-.subscription-card .plan-select{margin-top:auto;justify-content:space-between}
-.payment-panel{max-width:980px;margin:30px auto 0;padding:35px;border:1px solid #e2eaf2;border-top:5px solid var(--green);border-radius:15px;background:linear-gradient(145deg,#fff,#f8fafc);scroll-margin-top:24px;box-shadow:0 12px 32px rgba(18,48,84,.06)}
-.payment-heading{text-align:center;margin-bottom:27px}
-.payment-heading h3{font-size:25px;letter-spacing:-.7px;margin:10px 0}
-.payment-heading>p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}
-.payment-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.payment-details{padding:24px;border:1px solid #e2e8f0;border-radius:12px;background:white;text-align:center}
-.wallet-badges{display:flex;justify-content:center;gap:12px;margin-bottom:20px}
-.wallet-badges span{padding:9px 16px;border-radius:7px;color:white;font-size:14px;font-weight:800;letter-spacing:.7px;box-shadow:0 5px 12px #102b4e18}
-.yape-badge{background:#742284}.plin-badge{background:#00a9ce}
-.payment-details>small{display:block;color:#78879a;font-size:9px;font-weight:800;letter-spacing:1px}
-.payment-phone{display:flex;align-items:center;justify-content:center;gap:10px;margin:7px 0 17px}
-.payment-phone>a{font:800 27px 'Manrope',sans-serif;letter-spacing:.4px;color:var(--ink)}
-.copy-number{padding:7px 10px;border:1px solid #dce3eb;border-radius:20px;background:#fff;color:#53657a;font:700 10px 'DM Sans',sans-serif;cursor:pointer}
-.copy-number:hover{border-color:var(--blue);color:var(--blue)}
-.account-holder{padding:13px;border:1px solid #e7edf4;border-radius:8px;background:#f7f9fc}
-.account-holder small,.account-holder strong{display:block}
-.account-holder small{color:var(--muted);font-size:10px;margin-bottom:4px}
-.account-holder strong{font-size:13px;color:var(--ink)}
-.activation-time{display:inline-block;margin:14px 0 0;padding:7px 11px;border-radius:6px;background:#fff6d7;color:#695721;font-size:10px}
-.payment-steps h4{font-size:15px;margin:0 0 15px}
-.payment-steps ol{list-style:none;padding:0;margin:0 0 17px;counter-reset:payment-step}
-.payment-steps li{counter-increment:payment-step;position:relative;padding-left:41px;margin-bottom:15px;min-height:34px}
-.payment-steps li:before{content:counter(payment-step);position:absolute;left:0;top:0;width:29px;height:29px;display:grid;place-items:center;border-radius:50%;background:var(--blue);color:white;font-size:12px;font-weight:800}
-.payment-steps li strong,.payment-steps li span{display:block}
-.payment-steps li strong{font-size:11px;margin-bottom:3px}
-.payment-steps li span{color:var(--muted);font-size:10px;line-height:1.6}
-.whatsapp-button{width:100%;justify-content:space-between;background:#25d366;color:#073b25}
-.subscription-assurances{max-width:980px;margin:25px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.subscription-assurances article{padding:18px 14px;border:1px solid #e7edf4;border-radius:10px;background:#fff;text-align:center}
-.subscription-assurances article>span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#eaf1ff;color:var(--blue);font-weight:800;margin-bottom:9px}
-.subscription-assurances h4{font-size:12px;margin:0 0 6px}
-.subscription-assurances p{font-size:10px;line-height:1.6;color:var(--muted);margin:0}
-@media(max-width:680px){.subscription-grid{grid-template-columns:1fr}.subscription-card,.subscription-featured{padding:25px 21px}.subscription-featured{padding-top:46px}.subscription-card .plan-description{min-height:0}.plan-price-wrap .plan-price{font-size:35px}.payment-panel{padding:26px 19px}.payment-heading h3{font-size:21px}.payment-grid{grid-template-columns:1fr;gap:25px}.payment-details{padding:20px 13px}.payment-phone{gap:7px}.payment-phone>a{font-size:24px}.copy-number{font-size:9px;padding:7px 8px}.subscription-assurances{grid-template-columns:1fr}.subscription-assurances article{padding:16px}.recommended-badge{font-size:8px}}
+.subscription-card .plan-select{margin-top:auto;justify-conten
